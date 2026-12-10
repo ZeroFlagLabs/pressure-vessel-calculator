@@ -1,7 +1,11 @@
 # Pressure Vessel Calculator
 
-A compact ZeroFlagLabs Windows engineering calculator for cylindrical vessel stress assessment. Version 2.0.11 continues the original v1.0–v1.3 application history, using the final v1.3 equations with the redesigned ZeroFlagLabs interface.
+A compact ZeroFlagLabs Windows engineering calculator for cylindrical vessel stress assessment. Version 2.0.12 continues the original v1.0–v1.3 application history, using the final v1.3 equations with the redesigned ZeroFlagLabs interface.
 
+
+## v2.0.12 dialogue colour maintenance
+
+Application-owned dialogues now use the approved pale blue-grey background, white content panels and matching blue tab palette. Existing geometry, controls, calculation methods and reference data are unchanged.
 
 ## v2.0.11 dialogue consistency maintenance
 

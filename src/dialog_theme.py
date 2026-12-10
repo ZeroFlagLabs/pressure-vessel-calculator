@@ -1,4 +1,4 @@
-"""ZeroFlagLabs standard application-owned dialogue palette (workflow v2.34)."""
+"""ZeroFlagLabs standard application-owned dialogue palette (workflow v2.37)."""
 import re
 from pathlib import Path
 from shiboken6 import isValid
@@ -7,7 +7,7 @@ from PySide6.QtGui import QColor, QPalette
 from PySide6.QtWidgets import QApplication, QLabel, QScrollBar, QComboBox, QStyleFactory, QStyledItemDelegate
 
 DIALOG_STYLE = """
-QDialog { background:#f0f0f0; color:#174675; }
+QDialog { background:#F3F7FB; color:#174675; }
 QLabel { color:#174675; }
 QCheckBox { color:#242424; spacing:6px; }
 QCheckBox::indicator { width:14px; height:14px; border:1px solid #9ebfe2; border-radius:3px; background:white; }
@@ -21,8 +21,9 @@ QPushButton:hover { background:#d9ecff; }
 QPushButton:pressed { background:#c6def7; }
 QPushButton:disabled { color:#8795a5; background:#eff2f5; }
 QTabWidget::pane { background:white; border:1px solid #e7e7e7; border-radius:4px; }
-QTabBar::tab { background:#f1f1f1; border:1px solid #e5e5e5; border-top-left-radius:5px; border-top-right-radius:5px; padding:4px 11px; color:#344556; }
-QTabBar::tab:selected { background:white; color:#1b3452; border-bottom-color:white; }
+QTabBar::tab { background:#E5EDF6; border:1px solid #D8E4F0; border-top-left-radius:5px; border-top-right-radius:5px; padding:4px 11px; color:#164F8A; }
+QTabBar::tab:selected { background:white; color:#164F8A; font-weight:600; border-bottom:1px solid white; }
+QTabBar::tab:hover { background:#D9ECFF; }
 QTextBrowser, QTextBrowser:focus { background:white; border:1px solid #e7e7e7; border-radius:4px; color:#242424; }
 QTableWidget, QTableWidget:focus { border:1px solid #e7e7e7; border-radius:4px; background:white; alternate-background-color:#f3f7fb; color:#242424; selection-background-color:#e5f1fc; selection-color:#242424; }
 QHeaderView::section { color:#174675; }
